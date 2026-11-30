@@ -1,4 +1,4 @@
-![[luxury-living-room-design.jpg]]
+![[assets/luxury-living-room-design.jpg]]
 
 
 *A luxurious contemporary interior featuring expansive windows, sculptural gold lighting fixtures, decorative wall paneling, elegant furnishings, abstract artwork, and polished stone-like flooring.*
@@ -75,6 +75,19 @@ I particularly love high ceilings, spacious floor plans, large windows, dramatic
 What I love most about luxury interior design is the ability to incorporate elements from different design styles. I appreciate the functionality of modern design, the organization of minimalism, the artistic expression of contemporary design, and the timeless elegance of traditional design. Combining these elements allows me to create a luxurious space that reflects my individual personality and creativity.
 
 My ideal home would be a combination of modern luxury and contemporary interior design. I want my home to feel like a personal retreat where my family can relax, create memories, and enjoy the beauty of their surroundings. I believe true luxury is finding the perfect balance between elegance, comfort, functionality, and personal expression.
+
+## Additional Resources
+
+### Principles of Home Decoration
+
+*Principles of Home Decoration, With Practical Examples* 
+by Candace Wheeler (1903) explores foundational principles of interior decoration, including color, furnishings, materials, and artistic expression.
+
+Although this publication is historical, its principles can help readers understand the relationship between aesthetics, comfort, and intentional design.
+![[assets/principles-of-home-decoration.pdf]]
+*Source: Candace Wheeler, Principles of Home Decoration, 
+With Practical Examples (1903). Public domain.*
+
 
 ## Related Design Styles
 
