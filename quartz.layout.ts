@@ -7,10 +7,10 @@ export const sharedPageComponents: SharedLayout = {
   header: [],
   afterBody: [],
   footer: Component.Footer({
-    links: {
-      GitHub: "https://github.com/ggamel/template-knowledge-base-docs",
-    },
-  }),
+  links: {
+    GitHub: "https://github.com/tiaariel-cyber/interior-design-knowledge-base",
+  },
+}),
 }
 
 // components for pages that display a single page (e.g. a single note)
