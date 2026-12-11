@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Interior Design Knowledge Base",
+    pageTitle:"Interior Design Knowledge Base",
     enableSPA: true,
     enablePopovers: true,
     analytics: null,
